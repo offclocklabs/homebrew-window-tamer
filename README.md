@@ -16,4 +16,8 @@ Requires macOS 14 or later on Apple silicon. Workbench is ad-hoc signed and not 
 
 ## Demo
 
+<div align="center">
+
 https://github.com/user-attachments/assets/6c4badd3-8431-40dc-aa83-cef5a6658735
+
+</div>
