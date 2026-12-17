@@ -6,7 +6,7 @@ Homebrew cask for [Workbench](https://github.com/DieikRamos/window-tamer) — a 
 
 ```bash
 brew tap DieikRamos/window-tamer
-brew install --cask workbench
+brew install --cask window-tamer
 ```
 
 Requires macOS 14 or later on Apple silicon. Workbench is ad-hoc signed and not notarized; right-click the app and choose **Open** on first launch, then grant Accessibility permission.
