@@ -13,3 +13,7 @@ brew install --cask window-tamer
 Homebrew 7+ requires the trust step for third-party taps.
 
 Requires macOS 14 or later on Apple silicon. Workbench is ad-hoc signed and not notarized; right-click the app and choose **Open** on first launch, then grant Accessibility permission.
+
+## Demo
+
+https://github.com/user-attachments/assets/6c4badd3-8431-40dc-aa83-cef5a6658735
