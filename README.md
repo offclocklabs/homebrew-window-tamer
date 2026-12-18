@@ -5,8 +5,8 @@ Homebrew cask for Window Tamer — a native macOS menu bar window manager with p
 ## Install
 
 ```bash
-brew tap DieikRamos/window-tamer
-brew trust DieikRamos/window-tamer
+brew tap offclocklabs/window-tamer
+brew trust offclocklabs/window-tamer
 brew install --cask window-tamer
 ```
 
